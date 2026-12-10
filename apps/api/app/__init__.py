@@ -1,0 +1,1 @@
+"""CodeMind API application package."""
